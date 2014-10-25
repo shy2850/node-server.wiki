@@ -1,7 +1,7 @@
 f2e-server相关常见问题，欢迎补充！
 ====
 **Table of Contents** 
-- [f2e-server是做什么的？](#f2e-server是做什么的？)
+- [f2e-server是做什么的？](#f2e-server%E6%98%AF%E5%81%9A%E4%BB%80%E4%B9%88%E7%9A%84)
 - [如何使用f2e-server？](#如何使用f2e-server？)
   - [安装nodejs环境](#安装nodejs环境)
   - [安装f2e-server](#安装f2e-server)
