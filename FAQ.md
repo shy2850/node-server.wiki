@@ -1,9 +1,9 @@
 f2e-server相关常见问题，欢迎补充！
 ====
 **Table of Contents** 
-- [f2e-server是做什么的？](#f2e-server%E6%98%AF%E5%81%9A%E4%BB%80%E4%B9%88%E7%9A%84)
-- [如何使用f2e-server？](#%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8f2e-server)
-  - [安装nodejs环境](#%E5%AE%89%E8%A3%85nodejs%E7%8E%AF%E5%A2%83)
+- [f2e-server是做什么的？](#f2e-server是做什么的？)
+- [如何使用f2e-server？](#如何使用f2e-server？)
+  - [安装nodejs环境](#安装nodejs环境)
   - [安装f2e-server](#安装f2e-server)
   - [启动f2e-server](#启动f2e-server)
 
