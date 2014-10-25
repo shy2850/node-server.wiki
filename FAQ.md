@@ -1,4 +1,4 @@
-f2e-server相关常见问题，欢迎补充！
+f2e-server常见问题，欢迎补充！
 ====
 **Table of Contents** 
 - [f2e-server是做什么的](#f2e-server是做什么的)
